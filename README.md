@@ -17,5 +17,5 @@ Senior Data Analyst in Austin, Texas. By day I work in public-sector healthcare.
 
 - Website: [abdulzarbi.com](https://abdulzarbi.com)
 - Tableau Public: [public.tableau.com/app/profile/abdul.zarbi](https://public.tableau.com/app/profile/abdul.zarbi)
-<!-- - LinkedIn: [linkedin.com/in/...](https://www.linkedin.com/in/...) -->
+- LinkedIn: [linkedin.com/in/abdulzarbi](https://www.linkedin.com/in/abdulzarbi)
 
