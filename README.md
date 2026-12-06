@@ -2,11 +2,12 @@
 
 Senior Data Analyst in Austin, Texas. By day I work in public-sector healthcare. On my own time I build portfolio projects on **Texas public issues** using open data: health, air quality, public safety and mobility.
 
-![R](https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white) ![Quarto]
-(https://img.shields.io/badge/Quarto-39729E?logo=quarto&logoColor=white) ![MySQL]
-(https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white) ![Tableau Public]
-(https://img.shields.io/badge/Tableau_Public-E97627) ![Power BI](https://img.shields.io/badge/Power_
-BI-F2C811) ![SAS](https://img.shields.io/badge/SAS-0766D1)
+![R](https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white)
+![Quarto](https://img.shields.io/badge/Quarto-39729E?logo=quarto&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![Tableau Public](https://img.shields.io/badge/Tableau_Public-E97627)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811)
+![SAS](https://img.shields.io/badge/SAS-0766D1)
 
 ## What I'm working on 
 
