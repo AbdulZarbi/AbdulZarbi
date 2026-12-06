@@ -2,12 +2,12 @@
 
 Senior Data Analyst in Austin, Texas. By day I work in public-sector healthcare. On my own time I build portfolio projects on **Texas public issues** using open data: health, air quality, public safety and mobility.
 
-![R](https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white)
-![Quarto](https://img.shields.io/badge/Quarto-39729E?logo=quarto&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
-![Tableau Public](https://img.shields.io/badge/Tableau_Public-E97627)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811)
-![SAS](https://img.shields.io/badge/SAS-0766D1)
+[![R](https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white)](https://cran.r-project.org/)
+[![Quarto](https://img.shields.io/badge/Quarto-39729E?logo=quarto&logoColor=white)](https://quarto.org/)
+[![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)](https://www.mysql.com/)
+[![Tableau Public](https://img.shields.io/badge/Tableau_Public-E97627)](https://public.tableau.com/)
+[![Power BI](https://img.shields.io/badge/Power_BI-F2C811)](https://www.microsoft.com/en-us/power-platform/products/power-bi)
+[![SAS](https://img.shields.io/badge/SAS-0766D1)](https://www.sas.com/)
 
 ## What I'm working on 
 
@@ -15,7 +15,7 @@ Senior Data Analyst in Austin, Texas. By day I work in public-sector healthcare.
 
 - Building the analytics layer of my [MySQL data warehouse](https://github.com/AbdulZarbi/sql-data-warehouse-project)
 - Rebuilding my [Austin traffic crash analysis](https://github.com/AbdulZarbi/Austin-Traffic-Crash) from the ground up
-- Learning and building Power BI for dashboard design
+- Learning Power BI for dashboard design
 
 ## Featured projects
 
